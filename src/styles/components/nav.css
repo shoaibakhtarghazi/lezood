@@ -1,0 +1,113 @@
+/* ───────── Nav ───────── */
+.nav {
+  position: fixed;
+  top: 14px;
+  left: 0;
+  right: 0;
+  z-index: var(--z-nav);
+  padding-inline: var(--gutter);
+  transition: transform 0.5s var(--ease);
+  pointer-events: none;
+}
+.nav.is-hidden {
+  transform: translateY(-120%);
+}
+.nav__pill {
+  pointer-events: auto;
+  max-width: 1080px;
+  margin: 0 auto;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 9px 0 20px;
+  border-radius: 999px;
+  background: rgba(16, 18, 22, 0.66);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  backdrop-filter: blur(16px) saturate(1.3);
+  box-shadow:
+    inset 0 0 0 1px var(--line),
+    0 10px 40px -20px rgba(0, 0, 0, 0.8);
+}
+.nav__links {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+.nav__links a {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  color: var(--text-2);
+  transition:
+    color 0.25s,
+    background-color 0.25s;
+}
+.nav__links a:hover,
+.nav__links a.is-active {
+  color: var(--text);
+  background: var(--surface-2);
+}
+.nav__menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+}
+.nav__burger {
+  width: 18px;
+  height: 10px;
+  position: relative;
+}
+.nav__burger i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: var(--text);
+  transition:
+    transform 0.4s var(--ease),
+    top 0.4s var(--ease);
+}
+.nav__burger i:first-child {
+  top: 0;
+}
+.nav__burger i:last-child {
+  top: 8px;
+}
+.nav__menu[aria-expanded='true'] .nav__burger i:first-child {
+  top: 4px;
+  transform: rotate(45deg);
+}
+.nav__menu[aria-expanded='true'] .nav__burger i:last-child {
+  top: 4px;
+  transform: rotate(-45deg);
+}
+.menu {
+  pointer-events: auto;
+  max-width: 1080px;
+  margin: 8px auto 0;
+  padding: 10px;
+  border-radius: 22px;
+  background: rgba(16, 18, 22, 0.96);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.menu nav {
+  display: grid;
+  gap: 2px;
+}
+.menu a:not(.btn) {
+  padding: 14px 14px;
+  border-radius: 12px;
+  color: var(--text);
+  font-size: 1.0625rem;
+}
+.menu a:not(.btn):hover {
+  background: var(--surface-2);
+}
+.menu .btn {
+  margin-top: 8px;
+}

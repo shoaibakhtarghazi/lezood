@@ -1,0 +1,51 @@
+/* ───────── Cards (shared) ───────── */
+.card,
+.quote,
+.compare__card,
+.contact,
+.case {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--r);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+[data-spot]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(61, 220, 151, 0.1),
+    transparent 60%
+  );
+  transition: opacity 0.4s var(--ease);
+}
+[data-spot]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  padding: 1px;
+  background: radial-gradient(
+    300px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(61, 220, 151, 0.55),
+    transparent 60%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  transition: opacity 0.4s var(--ease);
+}
+[data-spot]:hover::before,
+[data-spot]:hover::after {
+  opacity: 1;
+}

@@ -1,0 +1,7 @@
+/* Scroll reveal. Elements marked data-reveal start hidden only when motion is available:
+   an inline script in the layout adds .js-motion before the first paint (never under
+   prefers-reduced-motion). <RevealOnScroll /> then animates them in and removes the attribute. */
+.js-motion [data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+}

@@ -1,0 +1,18 @@
+/* ───────── Home: "Start a Project" (the base layout is in contact.css) ───────── */
+.hc-wa {
+  margin-top: 26px;
+}
+.hc-wa em {
+  font-style: normal;
+  font-size: 0.8125rem;
+  color: var(--accent);
+}
+.contact .mail {
+  margin-top: 16px;
+}
+.hc-formlabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-3);
+}

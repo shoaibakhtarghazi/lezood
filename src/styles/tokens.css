@@ -1,0 +1,35 @@
+/* ==========================================================
+   Lezood — "The Stack"
+   Dark graphite product-studio · one "system running" green
+   Type: Instrument Sans + Instrument Serif italic accents + JetBrains Mono
+   ========================================================== */
+
+:root {
+  --bg: #181e26;
+  --bg-2: #1b222b;
+  --surface: rgba(32, 39, 48, 0.82);
+  --surface-2: #26303a;
+  --surface-3: #2e3843;
+  --line: rgba(255, 255, 255, 0.085);
+  --line-2: rgba(255, 255, 255, 0.15);
+  --text: #eceef1;
+  --text-2: #a4aab3; /* 8.4:1 on bg */
+  --text-3: #8b929c; /* 5.2:1 on bg — labels only */
+  --accent: #3ddc97; /* 11:1 on bg */
+  --accent-ink: #04150d;
+  --accent-soft: rgba(61, 220, 151, 0.12);
+  --bad: #ff7a6b;
+
+  --f-sans: var(--font-instrument-sans), 'Helvetica Neue', Arial, sans-serif;
+  --f-serif: var(--font-instrument-serif), Georgia, serif;
+  --f-mono: var(--font-jetbrains-mono), ui-monospace, Menlo, monospace;
+
+  --gutter: clamp(16px, 4vw, 40px);
+  --max: 1240px;
+  --r: 20px;
+  --r-sm: 12px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --z-nav: 50;
+  --z-top: 100;
+}

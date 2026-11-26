@@ -1,0 +1,238 @@
+/* ───────── Responsive ───────── */
+@media (max-width: 1080px) {
+  .bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .card--ai {
+    grid-column: span 2;
+  }
+  .card--sw,
+  .card--pe,
+  .card--web {
+    grid-column: span 1;
+  }
+  .card--web {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 900px) {
+  .nav__links,
+  .nav__cta {
+    display: none;
+  }
+  .nav__menu {
+    display: inline-flex;
+  }
+  .hero {
+    padding-top: 104px;
+  }
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+  .hero__stage {
+    min-height: 0;
+    aspect-ratio: 1 / 0.9;
+    margin-inline: calc(var(--gutter) * -1);
+  }
+  .tag {
+    min-width: 0;
+    padding: 7px 10px;
+    margin: -20px 0 0 18px;
+  }
+  .tag span {
+    display: none;
+  }
+  .tag::before {
+    width: 18px;
+  }
+  .tag::after {
+    right: calc(100% + 15px);
+  }
+  .stage__hint {
+    display: none;
+  }
+  .logos {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .logos__track {
+    width: 100%;
+  }
+  .card--ai {
+    grid-template-columns: 1fr;
+  }
+  .card--ai .card__visual {
+    order: -1;
+    border-left: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .float--b {
+    display: none;
+  }
+  .float--a {
+    top: 4%;
+    left: 4%;
+  }
+  .case {
+    position: relative;
+    top: 0;
+    height: auto;
+    grid-template-rows: auto auto auto;
+  }
+  .case__media {
+    aspect-ratio: 16 / 10;
+  }
+  .case__panel {
+    position: static;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    padding: 20px;
+  }
+  .case:hover .case__panel {
+    transform: none;
+    box-shadow: none;
+  }
+  .case__facts {
+    grid-template-columns: 1fr;
+  }
+  .case__facts div {
+    grid-template-columns: 80px 1fr;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 10px 0;
+  }
+  .case__btn {
+    justify-content: center;
+  }
+  .case__url {
+    min-width: 0;
+  }
+  .case__count,
+  .case__chips {
+    display: none;
+  }
+  .case__live {
+    margin-left: auto;
+    border-left: 0;
+  }
+  .process__pin {
+    min-height: 0;
+    padding: 28px 0;
+  }
+  .rail {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 24px calc(var(--gutter) * -1) 14px;
+    padding: 2px var(--gutter) 6px;
+    scrollbar-width: none;
+  }
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+  .rail__track {
+    display: none;
+  }
+  .rail__node {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    padding: 10px 14px 10px 36px;
+    border-radius: 12px;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .rail__node.is-active {
+    box-shadow: inset 0 0 0 1px var(--accent);
+  }
+  .rail__dot {
+    left: 14px;
+    top: 14px;
+  }
+  .rail__when {
+    display: none;
+  }
+  .pane {
+    grid-template-columns: 1fr;
+  }
+  .demo {
+    min-height: 0;
+  }
+  .win__body {
+    min-height: 0;
+  }
+  .win__title {
+    display: none;
+  }
+  .win__status {
+    white-space: nowrap;
+  }
+  .compare {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .voices {
+    grid-template-columns: 1fr;
+  }
+  .faq {
+    grid-template-columns: 1fr;
+  }
+  .faq__head {
+    position: static;
+  }
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  body {
+    font-size: 1rem;
+  }
+  .bento {
+    grid-template-columns: 1fr;
+  }
+  .card--ai,
+  .card--sw,
+  .card--pe,
+  .card--web {
+    grid-column: auto;
+  }
+  .actions .btn {
+    flex: 1 1 100%;
+  }
+  .hero__facts dd {
+    font-size: 1.125rem;
+  }
+  .stat {
+    padding: 18px;
+  }
+  .mock--scores .ring svg {
+    width: 54px;
+    height: 54px;
+  }
+  .ring b {
+    top: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .logos__track ul {
+    animation: none;
+  }
+}

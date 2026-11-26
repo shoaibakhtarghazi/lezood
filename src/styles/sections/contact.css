@@ -1,0 +1,169 @@
+/* ───────── Contact ───────── */
+.sec--contact {
+  padding-top: 0;
+}
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  padding: clamp(24px, 4vw, 56px);
+  overflow: hidden;
+  background:
+    radial-gradient(60% 80% at 0% 0%, rgba(61, 220, 151, 0.1), transparent 60%), var(--surface);
+}
+.assure {
+  margin-top: 28px;
+  display: grid;
+  gap: 12px;
+}
+.assure li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+}
+.assure svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mail {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.mail__addr {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.mail__copy {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  transition: background-color 0.25s;
+}
+.mail__copy:hover {
+  background: var(--surface-3);
+}
+.mail__status {
+  color: var(--accent);
+}
+.form {
+  display: grid;
+  gap: 18px;
+}
+.field {
+  display: grid;
+  gap: 8px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.field label,
+.field legend {
+  color: var(--text);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  padding: 0;
+}
+.field legend {
+  margin-bottom: 10px;
+}
+.opt {
+  color: var(--text-3);
+  font-weight: 400;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--bg-2);
+  color: var(--text);
+  font: 400 1rem/1.4 var(--f-sans);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  transition: box-shadow 0.25s;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 112px;
+}
+.field input:hover,
+.field textarea:hover {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.26);
+}
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.field.has-err input {
+  box-shadow: inset 0 0 0 2px var(--bad);
+}
+.field__err {
+  color: var(--bad);
+  font-size: 0.875rem;
+}
+.field__err:empty {
+  display: none;
+}
+.pick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pick label {
+  position: relative;
+  cursor: pointer;
+}
+.pick input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.pick span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    box-shadow 0.25s;
+}
+.pick label:hover span {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+.pick input:checked + span {
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: none;
+}
+.pick input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.form__done {
+  color: var(--accent);
+}
+.form__done:empty {
+  display: none;
+}

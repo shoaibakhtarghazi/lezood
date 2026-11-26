@@ -1,0 +1,32 @@
+/* ───────── Nav: the highlighted "Earn with us" link (a soft green pill with a $ badge) ───────── */
+.nav .nav__links a.nav__earn,
+.menu a.nav__earn:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px rgba(61, 220, 151, 0.28);
+}
+.nav .nav__links a.nav__earn:hover,
+.nav .nav__links a.nav__earn.is-active,
+.menu a.nav__earn:not(.btn):hover {
+  color: var(--accent);
+  background: rgba(61, 220, 151, 0.2);
+  box-shadow: inset 0 0 0 1px rgba(61, 220, 151, 0.5);
+}
+.nav__coin {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 700 0.6875rem/1 var(--f-mono);
+}
+/* mobile menu: the row stays a full-width tap target */
+.menu a.nav__earn:not(.btn) {
+  display: flex;
+}

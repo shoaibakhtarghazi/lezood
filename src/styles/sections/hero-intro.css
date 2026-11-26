@@ -1,0 +1,11 @@
+/* Hero intro: the start state of the entrance animation (the end state is set by HeroMotion).
+   Only active when the inline script in the layout has added .js-motion before the first paint
+   (never with reduced motion; the layout removes it again if the page scripts do not start),
+   so without JavaScript the hero is simply visible. */
+.js-motion .hero [data-in] {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.js-motion .hero .w > * {
+  transform: translateY(110%);
+}

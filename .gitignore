@@ -1,0 +1,20 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+next-env.d.ts
+
+# env (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# logs / os
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# the original single-file design (kept locally, not in git)
+Lezood-Website-Redesign.html

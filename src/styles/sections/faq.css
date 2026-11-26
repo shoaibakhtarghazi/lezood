@@ -1,0 +1,93 @@
+/* ───────── FAQ ───────── */
+.faq {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+.faq__head {
+  position: sticky;
+  top: 110px;
+  margin-bottom: 0;
+}
+.acc {
+  display: grid;
+  gap: 8px;
+}
+.acc__item {
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  transition: box-shadow 0.3s;
+}
+.acc__item:has(button[aria-expanded='true']) {
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.acc__item h3 {
+  font: inherit;
+}
+.acc__item button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  padding: 18px 20px;
+  min-height: 56px;
+  font: 500 1rem/1.4 var(--f-sans);
+  color: var(--text);
+}
+.acc__icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  position: relative;
+  background: var(--surface-3);
+  transition:
+    background-color 0.3s,
+    rotate 0.4s var(--ease);
+}
+.acc__icon::before,
+.acc__icon::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10px;
+  height: 1.5px;
+  background: var(--text);
+  transform: translate(-50%, -50%);
+  transition:
+    transform 0.4s var(--ease),
+    background-color 0.3s;
+}
+.acc__icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.acc__item button[aria-expanded='true'] .acc__icon {
+  background: var(--accent);
+}
+.acc__item button[aria-expanded='true'] .acc__icon::before,
+.acc__item button[aria-expanded='true'] .acc__icon::after {
+  background: var(--accent-ink);
+}
+.acc__item button[aria-expanded='true'] .acc__icon::after {
+  transform: translate(-50%, -50%) rotate(0);
+}
+.acc__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s var(--ease);
+}
+.acc__panel > div {
+  overflow: hidden;
+}
+.acc__panel p {
+  padding: 0 20px 20px;
+  max-width: 62ch;
+}
+.acc__item h3:has(button[aria-expanded='true']) + .acc__panel {
+  grid-template-rows: 1fr;
+}

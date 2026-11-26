@@ -1,0 +1,42 @@
+/* ───────── Logo (three stacked layers) ───────── */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 1.2rem/1 var(--f-sans);
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+.logo__mark {
+  position: relative;
+  width: 18px;
+  height: 16px;
+  display: inline-block;
+}
+.logo__mark i {
+  position: absolute;
+  left: 0;
+  width: 18px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--text);
+  transition: transform 0.5s var(--ease);
+}
+.logo__mark i:nth-child(1) {
+  top: 0;
+  background: var(--accent);
+}
+.logo__mark i:nth-child(2) {
+  top: 6px;
+  opacity: 0.75;
+}
+.logo__mark i:nth-child(3) {
+  top: 12px;
+  opacity: 0.5;
+}
+.logo:hover .logo__mark i:nth-child(1) {
+  transform: translateY(-2px);
+}
+.logo:hover .logo__mark i:nth-child(3) {
+  transform: translateY(2px);
+}

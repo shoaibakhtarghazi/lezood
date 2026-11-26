@@ -1,0 +1,6 @@
+/* ───────── Your own logo file (see src/data/brand.js) ───────── */
+.logo__img {
+  display: block;
+  width: auto;
+  height: var(--logo-h, 28px);
+}
